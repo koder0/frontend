@@ -1,0 +1,60 @@
+[
+    {
+        "img": "/img/project1.jpg",
+        "title": "ReState",
+        "description": "Real estate website",
+        "stack": [
+            "HTML",
+            "CSS"
+        ]
+    },
+    {
+        "img": "/img/project2.jpg",
+        "title": "Education",
+        "description": "Education website",
+        "stack": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ]
+    },
+    {
+        "img": "/img/project3.jpg",
+        "title": "pure.",
+        "description": "Cleaning service website",
+        "stack": [
+            "HTML",
+            "CSS",
+            "ReactJS"
+        ]
+    },
+    {
+        "img": "/img/project4.jpg",
+        "title": "Fonts",
+        "description": "Clean, minimalistic fonts",
+        "stack": [
+            "HTML",
+            "CSS"
+        ]
+    },
+    {
+        "img": "/img/project5.jpg",
+        "title": "Colorlib.",
+        "description": "Free html templates",
+        "stack": [
+            "HTML",
+            "CSS",
+            "VueJS"
+        ]
+    },
+    {
+        "img": "/img/project6.png",
+        "title": "Porfolio Page",
+        "description": "Personal portfolio page",
+        "stack": [
+            "HTML",
+            "CSS",
+            "ReactJS"
+        ]
+    }
+]

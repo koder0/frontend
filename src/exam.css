@@ -1,0 +1,26 @@
+.stack-items{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1000px;
+ }
+
+.nav-center {
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+
+.stack-items h2{
+    box-shadow: 5px 5px 0px 0px orange;
+}
+
+#contact textarea{
+    border: 1px solid #000;
+    border-radius: 5px;
+}
+
+@media (max-width: 600px) {
+    .stack-items{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

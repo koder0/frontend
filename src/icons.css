@@ -1,0 +1,41 @@
+@font-face {
+    font-family: "Font Awesome 6 Brands";
+    font-style: normal;
+    font-weight: 400;
+    font-display: block;
+    src: url(./assets/fa-brands-400.woff2) format("woff2"), url(./assets/fa-brands-400.ttf) format("truetype")
+}
+
+.fa-brands {
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    display: var(--fa-display, inline-block);
+    font-style: normal;
+    font-variant: normal;
+    line-height: 1;
+    text-rendering: auto
+}
+
+.fa-brands:before {
+    content: var(--fa)
+}
+
+.fa-brands {
+    font-family: "Font Awesome 6 Brands"
+}
+
+.fa-facebook {
+    --fa: "\f09a"
+}
+
+.fa-square-instagram {
+    --fa: "\e055"
+}
+
+.fa-github {
+    --fa: "\f09b"
+}
+
+.fa-linkedin {
+    --fa: "\f08c"
+}
